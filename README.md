@@ -2,7 +2,7 @@
 
 A responsive blog landing page built with HTML and CSS only (no JavaScript, no CSS frameworks) as a Route Academy front-end task, recreating a reference design.
 
-Live demo: TBD
+Live demo: https://islam-klieb.github.io/the-ux-review-blog/
 
 ## What I practiced
 
